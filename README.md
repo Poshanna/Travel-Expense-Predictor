@@ -1,7 +1,8 @@
 # 🌍 Travel Expense Predictor & Travel Services
 
-A smart travel planning web application that helps users estimate travel expenses, calculate travel distance, check weather conditions, analyze carbon footprint, and access useful travel services such as hotels, transport booking, food services, and emergency contacts.
+Travel Expense Predictor & Travel Services is an intelligent web-based travel planning application designed to simplify trip preparation by providing users with essential travel insights and utilities in a single platform. The application enables users to estimate travel expenses based on distance and mode of transportation, access real-time weather information for their destinations, evaluate the environmental impact of their journeys through carbon footprint analysis, and explore travel-related services such as hotel booking, transport facilities, food services, and emergency contacts.
 
+By integrating location-based calculations with sustainability awareness and practical travel assistance, the application offers a comprehensive and user-friendly solution that enhances travel planning, promotes informed decision-making, and encourages environmentally conscious travel practices.
 ---
 
 ## 🚀 Features

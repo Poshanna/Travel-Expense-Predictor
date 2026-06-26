@@ -169,10 +169,5 @@ inside a `screenshots/` folder and update the README.
 
 B.Tech - Artificial Intelligence & Machine Learning
 
-Interested in:
-- Web Development
-- Machine Learning
-- Artificial Intelligence
-- Software Development
 
 
